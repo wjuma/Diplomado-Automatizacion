@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+.env
+
+# VS Code settings
+.vscode/
+
+# Test and coverage reports
+*.cover
+*.pyc
+*.pyo
+*.pyd
+coverage.xml
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
